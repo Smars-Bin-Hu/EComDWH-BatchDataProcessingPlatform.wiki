@@ -1,9 +1,9 @@
-#### 1. Business logic && Tech Selection
+# 1. Business logic && Tech Selection
 
 - Business Logic
 - [Project Tech Architecture](./docs/doc/tech-architecture.md)
 
-#### 2. Data Warehouse Modelling
+# 2. Data Warehouse Modelling
 
 [DWH Modelling Standard Operation Procedure (SOP)](./docs/doc/dwh-modelling-sop.md)
 
@@ -20,7 +20,7 @@
 - SQL Development Specification
   - [Development Specification](./docs/doc/data-warehouse-development-specification/development-specification.md)
 
-#### 3. Troubleshooting
+# 3. Troubleshooting
 
   - [Future Bugs to Fix](./docs/doc/error-handling/future-fix.md)
   - [04_MAR_2025](./docs/doc/error-handling/04_MAR_2025.md)
@@ -28,7 +28,7 @@
   - [06_MAR_2025](./docs/doc/error-handling/06_MAR_2025.md)
 
 
-#### 4. Infrastructure & Building
+# 4. Infrastructure & Building
 
   - 核心架构docker容器分布图
   - Hadoop 3节点 的搭建和配置
@@ -39,7 +39,7 @@
   - airflow 节点的搭建和配置
   - `docker-compose` 文件的配置
 
-#### 5. Development
+# 5. Development
 
   - Data Warehousing
     - ods
@@ -51,9 +51,9 @@
   - Scheduler (Airflow)
   - some files under /scripts
 
-#### 6. Optimization
+# 6. Optimization
 
   - [Too many INFO logs: Reducing Spark Console Log Levels](./docs/doc/optimization/reducing-spark-console-log-levels.md)
 
-#### 7. Testing
+# 7. Testing
   - spark_connect_oracle.py  
