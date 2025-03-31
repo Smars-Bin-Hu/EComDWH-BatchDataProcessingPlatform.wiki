@@ -1,5 +1,3 @@
-## 📌 Project Documents `/docs`
-
 #### 1. Business logic && Tech Selection
 
 - Business Logic
